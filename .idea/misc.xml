@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
+<<<<<<< HEAD
     <option name="sdkName" value="Python 3.14 (Week 09 - Hashing and Auth)" />
   </component>
+=======
+    <option name="sdkName" value="Python 3.14 (Week 08 - Pulling Real Data)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.14 (Week 08 - Pulling Real Data)" project-jdk-type="Python SDK" />
+>>>>>>> 63d61312c49c232f237b04952a0ac5c73c886601
 </project>

@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/Week 09 - Hashing and Auth.iml" filepath="$PROJECT_DIR$/.idea/Week 09 - Hashing and Auth.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/Week 08 - Pulling Real Data.iml" filepath="$PROJECT_DIR$/.idea/Week 08 - Pulling Real Data.iml" />
+>>>>>>> 63d61312c49c232f237b04952a0ac5c73c886601
     </modules>
   </component>
 </project>
